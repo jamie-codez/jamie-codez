@@ -60,7 +60,8 @@
 ### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jamie-codez&theme=react-dark&custom_title=GitHub+Commit+Activity" alt="GitHub Contribution Graph" />
+  <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=jamie-codez&theme=react-dark&custom_title=GitHub+Commit+Activity" alt="GitHub Contribution Graph" /> -->
+ ![](./profile-3d-contrib/profile-green-animate.svg)
 </p>
 
 ---
