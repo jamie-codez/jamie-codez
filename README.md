@@ -36,7 +36,7 @@
 
 ### 🏆 GitHub Trophies
 <p align="center">
-  [https://github-profile-trophy.vercel.app/?username=jamie-codez&theme=darkhub&row=1&column=9](https://github-profile-trophy.vercel.app/?username=ryo-ma&theme=darkhub)
+ <img src='https://hacked-github-stat-trophies.vercel.app/?username=jamie-codez&theme=dracula&column=11'>
 </p>
 
 ---
