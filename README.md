@@ -36,7 +36,7 @@
 
 ### 🏆 GitHub Trophies
 <p align="center">
-  <img src="[https://github-profile-trophy.vercel.app/?username=jamie-codez&theme=darkhub&row=1&column=9](https://github-profile-trophy.vercel.app/?username=ryo-ma&theme=darkhub)" /> 
+  [https://github-profile-trophy.vercel.app/?username=jamie-codez&theme=darkhub&row=1&column=9](https://github-profile-trophy.vercel.app/?username=ryo-ma&theme=darkhub)
 </p>
 
 ---
