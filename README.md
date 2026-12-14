@@ -63,6 +63,7 @@
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=jamie-codez&theme=react-dark&custom_title=GitHub+Commit+Activity" alt="GitHub Contribution Graph" />
 </p>
+
 ---
 
 ### ⏰ Commit Timing
@@ -70,7 +71,6 @@
 <p align="center">
   <img src="https://ssr-contributions-svg.vercel.app/_/jamie-codez?chart=3dbar&format=svg">
 </p>
-
 
 ---
 
