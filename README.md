@@ -61,7 +61,7 @@
 
 <p align="center">
   <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=jamie-codez&theme=react-dark&custom_title=GitHub+Commit+Activity" alt="GitHub Contribution Graph" /> -->
- ![](./profile-3d-contrib/profile-green-animate.svg)
+[![Zero's github activity graph](https://github-readme-activity-graph.jamie-codez.workers.dev/graph?username=jamie-codez&custom_title=This%20is%20a%20title&hide_border=true)](https://github.com/jamie-codez/github-readme-activity-graph)
 </p>
 
 ---
